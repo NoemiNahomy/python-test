@@ -1,0 +1,4 @@
+django
+djangorestframework
+mysqlclient
+django-cors-headers==3.3.0
